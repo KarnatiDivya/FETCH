@@ -1,0 +1,24 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "anmuk"
+    },
+    {
+      "id": "2",
+      "name": "chaithanya"
+    },
+    {
+      "id": "3",
+      "name": "sai_varsha"
+    },
+    {
+      "id": "5",
+      "name": "varam"
+    },
+    {
+      "id": "6",
+      "name": "yashu"
+    }
+  ]
+}
